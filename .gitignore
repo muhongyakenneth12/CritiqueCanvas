@@ -1,0 +1,10 @@
+target/
+*.class
+.classpath
+.project
+.settings/
+*.tar.gz
+*.zip
+*.patch
+CHECKLIST.md
+PROJECT_SUMMARY.md
